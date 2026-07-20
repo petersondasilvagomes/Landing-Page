@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bússola Viagens — Seu próximo destino começa aqui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="#topo" class="logo">
+              <svg class="logo__icon" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+          <path d="M21 11L17.5 17.5L11 21L14.5 14.5L21 11Z" fill="currentColor"/>
+        </svg>
+        <span>Bússola Viagens</span>
+      </a>
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+ 
+  <section class="hero" id="topo">
+    <p class="eyebrow">Agência de viagens</p>
+    <h1 class="hero__title">Seu próximo destino <em>começa aqui</em>.</h1>
+    <p class="hero__subtitle">
+      Roteiros sob medida, do litoral às montanhas. A gente cuida do mapa,
+      você só precisa arrumar a mala.
+    </p>
+
+   
+    <button class="btn btn--primary" id="ctaButton">
+      Quero viajar <span aria-hidden="true">✈</span>
+    </button>
+  </section>
+
+ 
+  <section class="sobre" id="sobre">
+    <h2 class="section-title">Para onde vamos?</h2>
+    <p class="section-lead">
+      Trabalhamos com três tipos de fuga da rotina. Escolha a sua e fale
+      com a gente lá embaixo.
+    </p>
+
+    <div class="cards">
+      <article class="card">
+        <span class="card__tag">Praia</span>
+        <h3>Sol e maré</h3>
+        <p>Destinos costeiros para quem quer o som do mar como despertador.</p>
+      </article>
+      <article class="card">
+        <span class="card__tag">Montanha</span>
+        <h3>Ar puro e trilha</h3>
+        <p>Serras e vales para desacelerar entre café quente e paisagem.</p>
+      </article>
+      <article class="card">
+        <span class="card__tag">Cidade histórica</span>
+        <h3>Ruas com história</h3>
+        <p>Centros antigos, arquitetura e boas histórias em cada esquina.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+
+
+    <div class="ticket">
+      <div class="ticket__main">
+        <h2 class="section-title">Vamos planejar sua viagem</h2>
+        <p class="section-lead">
+          Preencha os dados abaixo. Se quiser, busque seu endereço só com o CEP
+          — a gente completa cidade e estado pra você.
+        </p>
+
+        <form id="formContato" novalidate>
+
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+          </div>
+
+          <div class="campo campo--cep">
+            <label for="cep">CEP (opcional)</label>
+            <div class="campo__linha">
+              <input type="text" id="cep" name="cep" placeholder="00000-000" maxlength="9">
+              <button type="button" class="btn btn--secondary" id="buscarCepBtn">Buscar endereço</button>
+            </div>
+            <p class="cep-resultado" id="cepResultado"></p>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte pra gente que viagem você tem em mente" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary">Enviar mensagem</button>
+        </form>
+
+   
+        <div class="agradecimento" id="agradecimento" hidden>
+          <p class="agradecimento__titulo">Obrigado <span id="nomeAgradecimento"></span>! ✈</p>
+          <p>Recebemos sua mensagem e em breve nossa equipe te chama.</p>
+          <button class="btn btn--secondary" id="novaMensagemBtn">Enviar outra mensagem</button>
+        </div>
+      </div>
+
+
+      <div class="ticket__stub" aria-hidden="true">
+        <span>BV</span>
+        <span>EMBARQUE</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Bússola Viagens — feito com HTML, CSS e JavaScript.</p>
+  </footer>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
